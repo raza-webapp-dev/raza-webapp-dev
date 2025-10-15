@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Ali Raza  
 
-<!--
-**raza-webapp-dev/raza-webapp-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Computer Science student** at *The University of Lahore*, passionate about turning ideas into interactive and scalable **web applications**.  
+Currently learning the **MERN Stack (MongoDB, Express, React, Node.js)** and exploring **AI & Machine Learning**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 What I'm Learning
+- MERN Stack Development  
+- JavaScript (ES6+), React.js  
+- Node.js, Express.js  
+- Git & GitHub  
+- Basics of AI/ML  
+
+---
+
+### 🚀 Goals
+- Build real-world web projects  
+- Contribute to open-source  
+- Explore AI-powered web apps  
+
+---
+
+### 📫 Let's Connect!
+- 💼 **GitHub:** [@raza-webapp-dev](https://github.com/raza-webapp-dev)  
+- 📧 **Email:** meharraza7474@gmail.com  
+- 🌍 **Location:** Lahore, Pakistan  
+
+---
+
+> “Code, Learn, Build, Repeat 💡”
